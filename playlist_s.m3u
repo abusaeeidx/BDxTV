@@ -34,6 +34,11 @@ http://193.47.62.55/hls/G555AAAAQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Georgia Liga" tvg-name="Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://pbs.twimg.com/profile_images/1825848604407275520/wi-U3cyM_400x400.jpg",Dila Gori vs FC Samgurali Tskhaltubo
+http://193.47.62.59/hls/ruuu.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Turkey Cup" tvg-name="Isparta 32 Spor vs Alanyaspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg",Isparta 32 Spor vs Alanyaspor
 http://193.47.62.55/hls/GMMMAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
