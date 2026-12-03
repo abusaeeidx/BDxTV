@@ -89,6 +89,16 @@ http://193.47.62.41/hls/JJJJ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Sweden Hockey SHL" tvg-name="HV 71 vs Skelleftea" tvg-logo="https://pbs.twimg.com/profile_images/2127357689843867648/c5bal1XA.jpg",HV 71 vs Skelleftea
+http://193.47.62.41/hls/GOOOA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Sweden Hockey SHL" tvg-name="Frolunda vs Timra" tvg-logo="https://pbs.twimg.com/profile_images/2127357689843867648/c5bal1XA.jpg",Frolunda vs Timra
+http://193.47.62.41/hls/GOOO.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Dutch KNVB Beker" tvg-name="FC Emmen vs FC Utrecht" tvg-logo="https://pbs.twimg.com/profile_images/1100735945916248064/hFs16Vt6_400x400.png",FC Emmen vs FC Utrecht
 http://193.47.62.50/hls/LLLLAAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
