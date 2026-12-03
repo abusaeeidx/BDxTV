@@ -24,6 +24,11 @@ http://193.47.62.50/hls/gyyyA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Basketball ENBL" tvg-name="AEL vs Zrinjski Mostar" tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg",AEL vs Zrinjski Mostar
+http://193.47.62.41/hls/KIKIKIAAQQa.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Croatia 1 HNL" tvg-name="Rijeka vs Dinamo Zagreb" tvg-logo="https://pbs.twimg.com/profile_images/1673315739833364480/Pv1mGpOB_400x400.jpg",Rijeka vs Dinamo Zagreb
 http://193.47.62.44/hls/jtttaaaqqqq.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
