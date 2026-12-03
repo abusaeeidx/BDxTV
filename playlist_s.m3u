@@ -29,6 +29,11 @@ http://193.47.62.41/hls/htttA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Handball EHF Euro Women" tvg-name="Denmark W vs Spain W" tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg",Denmark W vs Spain W
+http://193.47.62.41/hls/hyhyhy.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="Sweden Hockey SHL" tvg-name="Rogle vs Vaxjo" tvg-logo="https://pbs.twimg.com/profile_images/2127357689843867648/c5bal1XA.jpg",Rogle vs Vaxjo
 http://193.47.62.41/hls/JJJJqqqq.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
