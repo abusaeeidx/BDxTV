@@ -49,6 +49,11 @@ https://live01-cn-ali.kdptepw.cn/live/67556671_tsc.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Golf" tvg-name="GOLF Hero World Challenge" tvg-logo="https://pbs.twimg.com/profile_images/793023578895548416/ZQISsJe_.jpg",GOLF Hero World Challenge
+http://193.47.62.50/hls/gyyyA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="German Bundesliga" tvg-name="Elversberg vs Stuttgart" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg",Elversberg vs Stuttgart
 http://193.47.62.55/hls/SGGGGA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
