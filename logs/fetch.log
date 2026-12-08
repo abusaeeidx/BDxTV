@@ -14804,3 +14804,7 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 [2026-12-07 | 15:52:57] WARNING  [STRMCNTR] URL 12) No stream ID found.                                            (stc.py:298)
 [2026-12-07 | 15:52:57] WARNING  [STRMCNTR] URL 13) No stream ID found.                                            (stc.py:298)
 [2026-12-07 | 15:52:57] INFO     [STRMCNTR] Collected 1 event(s)                                                   (stc.py:515)
+[2026-12-08 | 04:42:28] INFO     [STRMCNTR] Scraping from "https://streamecenter.live"                             (stc.py:431)
+[2026-12-08 | 04:42:29] INFO     [STRMCNTR] Processing 1 URL(s)                                                    (stc.py:459)
+[2026-12-08 | 04:42:30] WARNING  [STRMCNTR] URL 1) No stream ID found.                                             (stc.py:298)
+[2026-12-08 | 04:42:30] INFO     [STRMCNTR] Collected 0 event(s)                                                   (stc.py:515)
