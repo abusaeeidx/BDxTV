@@ -44,8 +44,13 @@ http://193.47.62.59/hls/SZSZSZ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Spanish La Liga" tvg-name="Real Betis vs Racing Santander" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Real Betis vs Racing Santander
+#EXTINF:-1 group-title="Spanish La Liga" tvg-name="Real Betis vs Racing Santander --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Real Betis vs Racing Santander --- CH 1
 http://193.47.62.59/hls/SZSZSZAAAQQQQ.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Spanish La Liga" tvg-name="Real Betis vs Racing Santander --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Real Betis vs Racing Santander --- CH 2
+https://hlsdemo2.furcaloid.com/live/00586324.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -84,28 +89,53 @@ http://193.47.62.59/hls/SZSZSZA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Italy Women Serie A" tvg-name="Como vs Bologna" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg",Como vs Bologna
+#EXTINF:-1 group-title="Italy Women Serie A" tvg-name="Como vs Bologna --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg",Como vs Bologna --- CH 1
 http://193.47.62.41/hls/YFFFAAQQQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Nice vs Lens" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Nice vs Lens
+#EXTINF:-1 group-title="Italy Women Serie A" tvg-name="Como vs Bologna --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg",Como vs Bologna --- CH 2
+https://hlsdemo2.furcaloid.com/live/00584759.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Nice vs Lens --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Nice vs Lens --- CH 1
 http://193.47.62.41/hls/YFFFAAQQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Le Havre vs Le Mans" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Le Havre vs Le Mans
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Nice vs Lens --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Nice vs Lens --- CH 2
+https://hlsdemo2.furcaloid.com/live/00584426.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Le Havre vs Le Mans --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Le Havre vs Le Mans --- CH 1
 http://193.47.62.41/hls/YFFFAAQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Brest vs Troyes" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Brest vs Troyes
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Le Havre vs Le Mans --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Le Havre vs Le Mans --- CH 2
+https://hlsdemo2.furcaloid.com/live/00585107.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Brest vs Troyes --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Brest vs Troyes --- CH 1
 http://193.47.62.41/hls/YFFFAAQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Angers vs Strasbourg" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Angers vs Strasbourg
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Brest vs Troyes --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Brest vs Troyes --- CH 2
+https://hlsdemo2.furcaloid.com/live/00585108.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Angers vs Strasbourg --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Angers vs Strasbourg --- CH 1
 http://193.47.62.41/hls/YFFFAA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Ligue 1 France" tvg-name="Angers vs Strasbourg --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg",Angers vs Strasbourg --- CH 2
+https://hlsdemo2.furcaloid.com/live/00584429.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
