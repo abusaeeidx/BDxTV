@@ -119,6 +119,11 @@ http://193.47.62.41/hls/HOOO.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="English Premier League U18" tvg-name="Blackburn U18 vs Liverpool U18" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg",Blackburn U18 vs Liverpool U18
+http://193.47.62.44/hls/JRRRAAAQQAA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="German Women Bundesliga" tvg-name="Werder Bremen W vs Eintracht Frankfurt W" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg",Werder Bremen W vs Eintracht Frankfurt W
 http://193.47.62.41/hls/UVVVAAAQQQQA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
