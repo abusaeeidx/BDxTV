@@ -59,8 +59,13 @@ http://193.47.62.59/hls/J888.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Hockey World Cup U20" tvg-name="Finland U20 vs Slovakia U20" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg",Finland U20 vs Slovakia U20
+#EXTINF:-1 group-title="Hockey World Cup U20" tvg-name="Finland U20 vs Slovakia U20 --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg",Finland U20 vs Slovakia U20 --- CH 1
 http://193.47.62.55/hls/5UUU.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Hockey World Cup U20" tvg-name="Finland U20 vs Slovakia U20 --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1982747397609472000/axCuVhx5.jpg",Finland U20 vs Slovakia U20 --- CH 2
+https://live-ng.kinescopecdn.net/6b17a5ab-d9a2-4884-a177-50ccb93f7eac/master.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
